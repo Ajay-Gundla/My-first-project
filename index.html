@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>My project</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+
+        <link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <div>    
+        <header>
+            <video class="bg-video" autoplay muted loop>
+                <source src="video.mp4" type="video/mp4">
+            </video>
+
+            <nav class="navbar">
+                <div class="main">
+                    <span>Last Man Standing</span>
+                </div>
+
+                <ul class="nav-list" id="navList">
+                    <li><a href="season1.html">Season 1</a></li>
+                    <li><a href="#">Inventory</a></li>
+                    <li><a href="#">War Pass</a></li>
+                    <li><a href="#">Events</a></li>
+                </ul>
+
+                <div class="menu-btn" onclick="openMenu()">☰</div>
+
+                <button class="btn">Login</button>
+            </nav>
+
+            <div class="cap">
+                <h1>Last Man Standing</h1>
+                <p>Survive Till The End</p>
+            </div>
+
+            <div class="header-content">
+                <p class="header-desc">
+                    Drop into an intense battlefield where strategy, survival, and skill decide
+                    who becomes the.... Last Man Standing.
+                </p>
+
+                <div class="header-actions">
+                    <a href="#modes" class="header-btn explore"><b>Explore Modes</b></a>
+                    <a href="trailer.html" class="header-btn trailer"><b>Watch Trailer</b></a>
+                </div>
+            </div>
+        </header>
+        
+        <div id="modes" class="modes-section">
+            <div class="download-bar">
+                <a href="#" class="download-btn xbox">Xbox</a>
+                <a href="#" class="download-btn xboxpc">Xbox PC</a>
+                <a href="#" class="download-btn steam">Steam</a>
+                <a href="#" class="download-btn playstation">PlayStation</a>
+            </div>
+
+            <h2 class="section-title">Game Modes</h2>
+
+            <div class="mode-scroll">
+                <a href="battleroyale.html" class="mode-card">
+                    <img src="battle.jpg">
+                    <div class="mode-overlay">Battle Royale</div>
+                </a>
+
+                <a href="plunder.html" class="mode-card">
+                    <img src="plunder.jpg">
+                    <div class="mode-overlay">Plunder</div>
+                </a>
+
+                <a href="revival.html" class="mode-card">
+                    <img src="revival.jpg">
+                    <div class="mode-overlay">Revival</div>
+                </a>
+
+                <a href="zombie.html" class="mode-card">
+                    <img src="zombie.jpg">
+                    <div class="mode-overlay">Zombie Mode</div>
+                </a>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <div class="about-container">
+                <h2>About the Game</h2>
+                <p>
+                    Last Man Standing is a fast-paced battle experience inspired by modern
+                    war-zone combat. Drop in, survive against squads, and prove your skill
+                    in multiple modes designed for tactical gameplay and high-intensity action.
+                </p>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <h3>Last Man Standing</h3>
+                    <p>Survive Till The End</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#"></a>
+                    <a href="#">Seasons</a>
+                    <a href="#">Modes</a>
+                    <a href="#">Events</a>
+                </div>
+
+                <div class="footer-copy">
+                    <p>© 2025 Last Man Standing. College Project.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function openMenu() {
+            const nav_ = document.getElementById("navList");
+
+            if (nav_.classList.contains("active")) {
+                nav_.classList.remove("active");
+            } else {
+                nav_.classList.add("active");
+            }
+        }
+    </script>
+
+    </body>
+</html>

@@ -1,0 +1,381 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d14fa;
+    color: white;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+}
+header {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px; 
+}
+
+.bg-video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.navbar {
+    width: 100%;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(11, 18, 56, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.main {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: rgb(0, 255, 255);
+}
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    color: white;
+    cursor: pointer;
+    padding: 5px;
+}
+.nav-list {
+    list-style: none;
+    display: none; 
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: rgba(11, 18, 56, 0.98);
+    padding: 20px;
+    flex-direction: column;
+    gap: 1.5rem;
+    z-index: 20;
+    text-align: center;
+}
+
+.nav-list.active {
+    display: flex;
+}
+
+.nav-list li a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: 0.3s;
+    display: block;
+    padding: 0.5rem 0;
+}
+
+.nav-list li a:hover {
+    color: #00b3ff;
+    text-shadow: 0 0 10px #38bdf8;
+}
+
+.btn {
+    padding: 0.5rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 800;
+    border-radius: 8px;
+    background: blanchedalmond;
+    color: black;
+    border: none;
+    cursor: pointer;
+    margin-left: 2rem;
+    box-shadow: 0 0 10px rgb(50, 255, 255);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    box-shadow: 0 0 20px rgb(0, 118, 118);
+    transform: translateY(-2px);
+}
+
+.cap {
+    position: relative;
+    z-index: 2;
+    margin-top: 20vh;
+}
+
+.cap h1 {
+    font-size: 3rem;
+    text-shadow: 2px 2px 6px black;
+}
+
+.cap p {
+    font-size: 1.3rem;
+    letter-spacing: 2px;
+    font-weight: 600;
+    text-shadow: 0 2px 4px black;
+}
+
+.header-content {
+    margin-top: 2rem;
+    max-width: 700px;
+    padding: 0 2rem;
+}
+
+.header-desc {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #e5e7eb;
+    margin-bottom: 2rem;
+    text-shadow: 0 1px 3px black;
+}
+
+.header-actions {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.header-btn {
+    padding: 0.8rem 2rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.header-btn.explore {
+    background-color: #38bdf8;
+    color: #050814;
+    box-shadow: 0 0 15px rgba(56,189,248,0.4);
+}
+
+.header-btn:hover {
+    transform: translateY(-2px);
+}
+
+.header-btn.trailer {
+    background: transparent;
+    color: white;
+    border: 2px solid #38bdf8;
+    box-shadow: 0 0 10px rgba(56,189,248,0.3);
+}
+
+.header-btn.trailer:hover {
+    background-color: #38bdf8;
+    color: #050814;
+}
+
+.download-bar {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+    padding: 0 2rem;
+}
+
+.download-btn {
+    padding: 0.8rem 2rem;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    color: black;
+}
+
+.download-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(255,255,255,0.2);
+}
+
+.download-btn.xbox,
+.download-btn.xboxpc,
+.download-btn.steam,
+.download-btn.playstation {
+    background-color: blanchedalmond;
+}
+.modes-section {
+    padding: 4rem 0;
+    background-color: #0d0d14fa;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+.mode-scroll {
+    display: flex;
+    gap: 2rem;
+    padding: 0 2rem 1rem;
+    overflow-x: auto;
+}
+
+.mode-card {
+    min-width: 300px;
+    height: 180px;
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.mode-card:hover{
+    box-shadow: 3px 3px 5px rgb(60, 255, 203);
+    transform: translateY(-5px);
+    transition: transform 0.3s;
+}
+
+.mode-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mode-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.75), rgba(0,0,0,0.35));
+    display: flex;
+    align-items: center;
+    padding-left: 1.5rem;
+    font-size: 1.3rem;
+    color: #e5faff;
+}
+
+.about-section {
+    padding: 5rem 2rem;
+    background-color: #0b0f1f;
+}
+
+.about-container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+.footer {
+    background-color: #050814;
+    padding: 3rem 2rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+.main,
+.cap h1,
+.section-title,
+.about-container h2,
+.footer-brand h3,
+.header-btn,
+.download-btn,
+.mode-overlay {
+    font-family: 'Teko', sans-serif;
+    letter-spacing: 1.5px;
+}
+
+@media (max-width: 767px) {
+
+    .menu-btn {
+        display: block;
+    }
+
+    .cap {
+        margin-top: 10vh;
+    }
+    
+    .cap h1 {
+        font-size: 2.2rem;
+    }
+    
+    .cap p {
+        font-size: 1.1rem;
+        letter-spacing: 1px;
+    }
+    .header-actions {
+        flex-direction: column;
+        width: 100%;
+        max-width: 280px;
+        margin: 0 auto;
+        gap: 1rem;
+    }
+    
+    .header-btn {
+        width: 100%;
+        padding: 0.8rem 1rem;
+    }
+    .download-bar {
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .download-btn {
+        width: 100%;
+        max-width: 250px;
+    }
+    
+    .mode-scroll {
+        flex-direction: column;
+        overflow-x: visible;
+        gap: 1.5rem;
+        padding: 0 1rem;
+    }
+    
+    .mode-card {
+        min-width: 100%;
+        height: 200px;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+        padding: 0 1rem;
+    }
+    .footer-links {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+@media screen and (min-width: 768px) {
+
+    .nav-list {
+        display: flex ;
+        position: static;
+        width: auto;
+        background: transparent;
+        padding: 0;
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .menu-btn {
+        display: none ;
+    }
+    .mode-scroll {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        overflow-x: visible;
+        gap: 2rem;
+        padding: 0 2rem;
+    }
+    
+    .mode-card {
+        min-width: auto;
+        height: 200px;
+    }
+}

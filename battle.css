@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0d0d14fa;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(11, 18, 56, 0.95);
+    z-index: 100;
+}
+
+.main {
+    font-family: 'Teko', sans-serif;
+    font-size: 1.8rem;
+    color: cyan;
+}
+
+.btn {
+    text-decoration: none;
+    background: blanchedalmond;
+    color: black;
+    padding: 0.5rem 1.4rem;
+    border-radius: 8px;
+    font-weight: bold;
+    box-shadow: 0 0 5px rgb(50, 255, 255);
+}
+
+.btn:hover{
+    padding: 0.53rem 1.45rem;
+    box-shadow: 0px 0px 10px rgb(50, 255, 255);
+}
+
+
+.mode-hero {
+    position: relative;
+    width: 100%;
+    height: 85vh;
+    overflow: hidden;
+    margin-top: 70px;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.6);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-overlay h1 {
+    font-family: 'Teko', sans-serif;
+    font-size: 4rem;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px black;
+}
+
+.hero-overlay p {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    color: #e5e7eb;
+}
+
+
+.mode-content {
+    max-width: 1200px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.mode-desc {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: #cbd5e1;
+    max-width: 900px;
+    margin: 0 auto 3rem;
+}
+
+
+.mode-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.feature-box {
+    position: relative;
+    height: 260px;
+    border-radius: 18px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+    transition: transform 0.35s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 3px 3px 5px rgb(60, 255, 203);
+}
+
+.feature-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.65);
+    transition: transform 0.5s ease;
+}
+
+.feature-box:hover img {
+    transform: scale(1.1);
+}
+
+.feature-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.85),
+        rgba(0,0,0,0.2)
+    );
+}
+
+.feature-overlay h3 {
+    font-family: 'Teko', sans-serif;
+    font-size: 1.6rem;
+    letter-spacing: 1.5px;
+}
+
+.feature-overlay p {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+}
+
+.feature-img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 1rem;
+    filter: drop-shadow(0 0 8px rgba(0,0,0,0.6));
+}
+
+.download-area {
+    margin: 5rem auto 4rem;
+    padding: 0 2rem;
+    text-align: center;
+}
+
+.download-title {
+    font-family: 'Teko', sans-serif;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 2.5rem;
+}
+
+.download-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.download-btn {
+    padding: 0.9rem 2.2rem;
+    border-radius: 10px;
+    text-decoration: none;
+    font-family: 'Teko', sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 1.5px;
+    color: black;
+    background: blanchedalmond;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.download-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 18px rgba(255,255,255,0.35);
+}
+.about-section {
+    padding: 5rem 2rem;
+    background-color: #0b0f1f;
+}
+.about-container {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+.footer {
+    background-color: #050814;
+    padding: 3rem 2rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+
+  .mode-features {
+    grid-template-columns: 1fr;
+  }
+  .download-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .download-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+}
